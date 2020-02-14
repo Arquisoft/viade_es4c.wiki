@@ -7,4 +7,4 @@
 -All of the document <br>
 
 **12_Glosario**<br>
--Will be filled by everybody <br>
+-Done in group<br>
