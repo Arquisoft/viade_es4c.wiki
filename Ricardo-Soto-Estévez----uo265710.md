@@ -1,6 +1,6 @@
-# Trabajo realizado
+# Work log
 
-## Documentación
+## Documentation
 
 ### 03_system_scope_and_context.adoc 
 Documented system scope and technical context. ([Issue #5](https://github.com/Arquisoft/viade_es4c/issues/5))
